@@ -17,7 +17,9 @@ Research prototype for combining financial news representations and temporal for
 git clone https://github.com/yamenetoo/Attention-Based-Multi-Asset-Forecasting-with-News-Driven-Criteria.git
 cd Attention-Based-Multi-Asset-Forecasting-with-News-Driven-Criteria
 python -m venv venv
-# Activate the environment for your platform.
+# Linux/macOS:
+source venv/bin/activate
+# Windows PowerShell (instead): .\venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 ```
 
