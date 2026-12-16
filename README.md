@@ -30,3 +30,10 @@ The FinBERT wrapper loads pretrained model resources through Transformers. Netwo
 This checkout does not contain a complete training, evaluation, backtesting or criteria-extraction pipeline, the manuscript, or datasets. The earlier README described a broader planned architecture; it remains available in Git history. No reproducible end-to-end forecasting or trading performance is claimed. Attention weights alone do not establish causal effects. Validate chronological splits, leakage controls and transaction costs before interpreting any future experiments.
 
 See [LICENSE](LICENSE).
+
+## Related methodology
+
+- [medsent](https://github.com/yamenetoo/medsent) — Text sentiment analysis research components.
+- [Artificial-Neural-Network-Analysis-Using-Statistical-Approaches](https://github.com/yamenetoo/Artificial-Neural-Network-Analysis-Using-Statistical-Approaches) — Statistical neural network analysis.
+
+If this research is useful to you, consider starring the repository to bookmark it. Feedback and reproducible issue reports are welcome.
